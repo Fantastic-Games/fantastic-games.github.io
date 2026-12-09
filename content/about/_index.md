@@ -17,6 +17,8 @@ Our goal at Fantastic Games is to craft experiences we want to play ourselves. T
 ## Assistant Manager
 Hello! My name is Neo Neko Star or “Neo” for short, I am the assistant manager for Project Azrael and documentation lead. I am a huge fan of front-end work and love many genres of video games such as survival, FPS and co-op games. Here at Fantastic Games we prioritize creative freedom, and make sure all members are able to contribute and have their own game ideas heard and worked on. Our goal is to make quality games while also creating a uniqueness only found in our team.
 
+Image credit [@runescrepe](https://www.instagram.com/runescrepe)
+
 
 ![Image of Aldo aldorithms Avalos](/bio/aldo.jpg)
 # Aldo “aldorithms” Avalos
