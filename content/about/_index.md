@@ -39,7 +39,7 @@ Brenden’s favorite games are Counter Strike, Fallout, Elder Scrolls, Resident 
 ## Concept Artist
 Name’s RB. I’m a grunt at Fantastic Games who doesn’t know how to keep his creative tongue sealed when it comes to writing.
 
-I work on the art side of the team; Concept Artist for Project ██████, Pixel Artist in Aseprite for Project Zweihander, or just doodling my boss caught in a King chain grab or Armor King’s combo hell.
+I work on the art side of the team; Concept Artist for Project ██████, Pixel Artist in Aseprite for Project ██████████, or just doodling my boss caught in a King chain grab or Armor King’s combo hell.
 
 ![Image of Joseph Juan Benavidez Animator](/bio/ben.jpg)
 # Joseph Juan Benavidez
